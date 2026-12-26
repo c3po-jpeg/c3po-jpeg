@@ -21,4 +21,4 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-[![c3po-jpeg's GitHub stats](https://gitshine.com/card/c3po-jpeg?layout=languages)](https://gitshine.com/stats/c3po-jpeg)
+[![c3po-jpeg's GitHub stats](https://gitshine.com/card/c3po-jpeg?theme=tokyonight)](https://gitshine.com/stats/c3po-jpeg)
